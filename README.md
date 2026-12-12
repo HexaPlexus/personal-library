@@ -38,7 +38,7 @@ personal-library/
 
 1. Клонируйте репозиторий и перейдите в корневую директорию проекта:
    ```bash
-   git clone #<url-репозитория> заглушка
+   git clone <url-репозитория>
    cd personal-library
    ```
 
@@ -60,7 +60,6 @@ personal-library/
    ```bash
    python -m personal_library
    ```
-   *(Либо командой `personal-library`, если прописана секция `[project.scripts]` в `pyproject.toml`).*
 
 ## Тестирование
 

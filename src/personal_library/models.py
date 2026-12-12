@@ -39,24 +39,6 @@ Book = TypedDict(  # noqa: UP013 линтер ругается.
 )
 
 
-# def create_book(
-#     book_id: int,
-#     title: str,
-#     author: str,
-#     year: int,
-#     pages: int,
-#     is_read: bool = False
-# ) -> Book:
-#     return {
-#         "id": book_id,
-#         "title": title,
-#         "author": author,
-#         "year": year,
-#         "pages": pages,
-#         "is_read": is_read,
-#     }
-
-
 # строковые значения нормализуются, известные истинные маркеры дают True остальные False
 # нестандартные строковые значения обрабатываются через truthiness.
 def book_from_dict(data: dict[str, Any]) -> Book:

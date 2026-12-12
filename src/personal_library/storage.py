@@ -6,7 +6,6 @@ from personal_library.models import Book, book_from_dict
 
 
 def save_book(books: list[Book], file_path: Path) -> bool:
-    #    data: list[dict[str, Any]] = []
 
     try:
         with open(file=file_path, mode="w", encoding="utf-8") as json_book:
